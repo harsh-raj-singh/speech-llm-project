@@ -1,0 +1,19 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+.pytest_cache/
+.mypy_cache/
+
+# Local notebooks and generated audio artifacts
+*.ipynb
+*.wav
+*.mp3
+
+# Common model and experiment outputs
+*.pt
+*.pth
+*.ckpt
+*.safetensors
